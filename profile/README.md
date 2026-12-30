@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ramansuite.github.io/download/"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Framansuite.github.io%2Fdownloads.json&query=%24.total&label=downloads&color=2b5fb3&cacheSeconds=3600" alt="Downloads"></a>
+  <a href="https://ramansuite.github.io/download/"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Framansuite.github.io%2Fdownloads.json&query=%24.total&label=downloads&color=2b5fb3&cacheSeconds=3600&v=2" alt="Downloads"></a>
 </p>
 
 <p align="center">
@@ -21,8 +21,8 @@
 
 | Repository | What | Build | Latest release | Downloads |
 |---|---|---|---|---|
-| **[RamanSuite-Python](https://github.com/RamanSuite/RamanSuite-Python)** | the program: Windows, macOS, Linux | [![Build](https://github.com/RamanSuite/RamanSuite-Python/actions/workflows/ci.yml/badge.svg)](https://github.com/RamanSuite/RamanSuite-Python/actions/workflows/ci.yml) | [![Release](https://img.shields.io/github/v/release/RamanSuite/RamanSuite-Python)](https://github.com/RamanSuite/RamanSuite-Python/releases/latest) | [![Downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Framansuite.github.io%2Fdownloads.json&query=%24.repos.python.total&label=downloads&color=2b5fb3&cacheSeconds=3600)](https://github.com/RamanSuite/RamanSuite-Python/releases) |
-| **[RamanSuite-Matlab](https://github.com/RamanSuite/RamanSuite-Matlab)** | the MATLAB add-on | [![Build](https://github.com/RamanSuite/RamanSuite-Matlab/actions/workflows/ci.yml/badge.svg)](https://github.com/RamanSuite/RamanSuite-Matlab/actions/workflows/ci.yml) | [![Release](https://img.shields.io/github/v/release/RamanSuite/RamanSuite-Matlab)](https://github.com/RamanSuite/RamanSuite-Matlab/releases/latest) | [![Downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Framansuite.github.io%2Fdownloads.json&query=%24.repos.matlab.total&label=downloads&color=2b5fb3&cacheSeconds=3600)](https://github.com/RamanSuite/RamanSuite-Matlab/releases) |
+| **[RamanSuite-Python](https://github.com/RamanSuite/RamanSuite-Python)** | the program: Windows, macOS, Linux | [![Build](https://github.com/RamanSuite/RamanSuite-Python/actions/workflows/ci.yml/badge.svg)](https://github.com/RamanSuite/RamanSuite-Python/actions/workflows/ci.yml) | [![Release](https://img.shields.io/github/v/release/RamanSuite/RamanSuite-Python)](https://github.com/RamanSuite/RamanSuite-Python/releases/latest) | [![Downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Framansuite.github.io%2Fdownloads.json&query=%24.repos.python.total&label=downloads&color=2b5fb3&cacheSeconds=3600&v=2)](https://github.com/RamanSuite/RamanSuite-Python/releases) |
+| **[RamanSuite-Matlab](https://github.com/RamanSuite/RamanSuite-Matlab)** | the MATLAB add-on | [![Build](https://github.com/RamanSuite/RamanSuite-Matlab/actions/workflows/ci.yml/badge.svg)](https://github.com/RamanSuite/RamanSuite-Matlab/actions/workflows/ci.yml) | [![Release](https://img.shields.io/github/v/release/RamanSuite/RamanSuite-Matlab)](https://github.com/RamanSuite/RamanSuite-Matlab/releases/latest) | [![Downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Framansuite.github.io%2Fdownloads.json&query=%24.repos.matlab.total&label=downloads&color=2b5fb3&cacheSeconds=3600&v=2)](https://github.com/RamanSuite/RamanSuite-Matlab/releases) |
 | **[ramansuite.github.io](https://github.com/RamanSuite/ramansuite.github.io)** | the website, help and user guide | [![Website](https://github.com/RamanSuite/ramansuite.github.io/actions/workflows/pages/pages-build-deployment/badge.svg)](https://ramansuite.github.io) | | |
 
 ## News
