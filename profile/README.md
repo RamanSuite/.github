@@ -27,6 +27,12 @@
 
 ## News
 
+* **31 December 2026: RamanSuite 0.1.1, stable release**, bug fixes and small improvements, for Windows, macOS, Linux and the Microsoft Store.
+  [Download](https://github.com/RamanSuite/RamanSuite-Python/releases/latest)
+  · [What's new](https://ramansuite.github.io/changelog/#program-notes)
+* **31 December 2026: MATLAB add-on 0.1.1, stable release**, for MATLAB R2024b and R2025b.
+  [Download](https://github.com/RamanSuite/RamanSuite-Matlab/releases/latest)
+  · [What's new](https://ramansuite.github.io/changelog/#matlab-notes)
 * **29 December 2026: RamanSuite 0.1.0**, the first release of the program, for Windows, macOS and Linux.
   [Download](https://github.com/RamanSuite/RamanSuite-Python/releases/latest)
   · [Read the post](https://ramansuite.github.io/blog/2026-12-29-ramansuite-0-1-0.html)
